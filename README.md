@@ -1,5 +1,7 @@
 # DLSfinalProject
-Наверное каждому человеку хотелось хотя бы раз изменить фотографию и сделать другой. 
+Наверное каждому человеку хотелось хотя бы раз превратить себя в шрека или бетмена. 
+StyleCLIP и его старший брат StyleGAN-NADA как раз помогает решить этот вопрос!!!
+(проект CLIP-Guided Domain Adaptation of Image Generators)
 # StyleGAN-NADA project skeleton
 
 Files:
