@@ -1,0 +1,8 @@
+torch>=1.13
+torchvision
+ftfy
+regex
+tqdm
+gradio
+scipy
+git+https://github.com/openai/CLIP.git
